@@ -1,0 +1,15 @@
+HTML
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8">
+  <title>我的圖片</title>
+  <style>
+    body { text-align: center; background: #f5f5f5; padding: 20px; }
+    img { max-width: 100%; border-radius: 8px; margin-bottom: 16px; }
+  </style>
+</head>
+<body>
+  <img src="./pic1.jpg" alt="圖片">
+</body>
+</html>
